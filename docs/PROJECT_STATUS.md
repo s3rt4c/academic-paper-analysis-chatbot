@@ -44,3 +44,5 @@ This file records declared state. It is not merge evidence and authorizes nothin
 - "Acceptance" in validation and benchmark records means technical tests, not owner acceptance.
 - The Phase-1B and Phase-1C benchmark records name no tested commit.
 - PR #4 was closed unmerged and superseded by PR #5.
+- The README still lists the Phase-1C publication review as pending; no public record of that review was found.
+- The README says V1.1 public revision binding requires a separate projection and revalidation. PR #5 reports a blob-exact projection with focused checks and no repeated live run; the README text was not updated.
